@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mochammad Athar Al Farizi · Portofolio / Portfolio</title>
+<meta name="description" content="Portofolio digital Teknik Komputer dan Jaringan: infrastruktur jaringan, administrasi server, troubleshooting.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f3f5fb; --surface:#fff; --ink:#0f1a3d; --muted:#5a6685; --line:#dde3f2;
+  --accent:#3452ff; --accent-ink:#fff; --soft:#e8ecff; --amber:#ffb11f;
+  --night:#0b1230; --night-ink:#dfe7ff;
+  --fd:"Bricolage Grotesque","Segoe UI",sans-serif; --fb:"Instrument Sans","Segoe UI",sans-serif; --fm:"JetBrains Mono",ui-monospace,Consolas,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0a1020; --surface:#121a33; --ink:#eaf0ff; --muted:#9aa8cc; --line:#222d4d;
+  --accent:#8196ff; --accent-ink:#0a1020; --soft:#1a2548; color-scheme:dark;}}
+:root[data-theme="dark"]{
+  --bg:#0a1020; --surface:#121a33; --ink:#eaf0ff; --muted:#9aa8cc; --line:#222d4d;
+  --accent:#8196ff; --accent-ink:#0a1020; --soft:#1a2548; color-scheme:dark;}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 var(--fb);overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:8px}
+.wrap{width:min(1120px,100% - 32px);margin-inline:auto}
+h1,h2,h3{font-family:var(--fd);line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(1.9rem,4vw,2.8rem);font-weight:800;letter-spacing:-.02em;margin-bottom:10px}
+h3{font-weight:700}
+p{margin:0 0 12px;max-width:62ch}
+
+/* header */
+header.top{position:sticky;top:12px;z-index:20;margin-top:12px}
+.bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:8px 8px 8px 20px;border-radius:999px;background:color-mix(in srgb,var(--surface) 82%,transparent);backdrop-filter:blur(12px);border:1px solid var(--line)}
+.logo{font-family:var(--fd);font-weight:800;font-size:18px;text-decoration:none;letter-spacing:-.01em}
+.logo i{font-style:normal;color:var(--accent)}
+nav{margin-left:auto;display:flex;gap:2px;overflow-x:auto}
+nav a{text-decoration:none;padding:7px 14px;border-radius:999px;font-size:15px;font-weight:500;color:var(--muted);white-space:nowrap}
+nav a:hover{background:var(--soft);color:var(--ink)}
+.ctrl{display:flex;gap:6px}
+.pill{font:600 13px var(--fb);border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:8px 14px;cursor:pointer}
+.pill:hover{border-color:var(--accent)}
+.seg{display:flex;border:1px solid var(--line);border-radius:999px;background:var(--surface);padding:3px}
+.seg button{font:600 13px var(--fb);border:0;background:none;color:var(--muted);padding:5px 12px;border-radius:999px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+
+/* hero */
+.hero{padding:64px 0 72px;background:radial-gradient(circle at 1px 1px,color-mix(in srgb,var(--ink) 14%,transparent) 1px,transparent 0) 0 0/26px 26px;margin-top:-60px;padding-top:130px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center}
+.who{display:flex;align-items:center;gap:14px;margin-bottom:22px}
+.avatar{width:68px;height:68px;border-radius:50%;border:3px solid var(--accent);background:var(--soft);display:grid;place-items:center;font:800 22px var(--fd);color:var(--accent);overflow:hidden;flex:none}
+.avatar img{width:100%;height:100%;object-fit:cover}
+.who span{color:var(--muted);font-size:15px;line-height:1.35}
+.hero h1{font-size:clamp(2.5rem,6.2vw,4.6rem);font-weight:800;letter-spacing:-.035em;margin-bottom:18px}
+.lead{font-size:1.18rem;color:var(--muted)}
+.ping{display:inline-block;margin-top:6px;font:400 14px var(--fm);color:var(--muted);background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.ping b{color:var(--accent);font-weight:500}.ping em{font-style:normal;color:#22a559}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-block;text-decoration:none;font-weight:600;padding:13px 24px;border-radius:14px;border:1px solid var(--line);background:var(--surface);transition:transform .15s}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.btn:hover{transform:translateY(-2px)}
+.net{background:var(--night);border-radius:28px;padding:18px;box-shadow:0 30px 60px -30px rgba(52,82,255,.55);position:relative;overflow:hidden}
+.net::before{content:"";position:absolute;inset:auto -20% -40% 20%;height:70%;background:radial-gradient(closest-side,rgba(52,82,255,.5),transparent);pointer-events:none}
+.net svg{width:100%;height:auto;display:block;position:relative}
+.net .ln{stroke:#3b4a82;stroke-width:2}
+.net .nd{fill:#141e47;stroke:#4a5cb0;stroke-width:1.5}
+.net .nd.hot{fill:#2a3dc7;stroke:#8fa0ff}
+.net text{font:500 12px var(--fb);fill:var(--night-ink);text-anchor:middle}
+.net .cap{font-size:11px;fill:#8d9bd0}
+.net .pk{fill:var(--amber)}
+
+/* sections */
+section.block{padding:84px 0}
+.sub{color:var(--muted);font-size:1.05rem;margin-bottom:34px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:26px;min-width:0}
+.about{display:grid;grid-template-columns:1.3fr 1fr;gap:20px}
+.about .txt p{font-size:1.1rem;max-width:56ch}
+.traits{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.traits span{background:var(--soft);padding:7px 16px;border-radius:999px;font-weight:600;font-size:15px}
+.goal{background:var(--night);color:var(--night-ink);border:0;display:flex;flex-direction:column;justify-content:center}
+.goal small{color:#8d9bd0;font-size:14px}
+.goal h3{font-size:1.9rem;margin:8px 0;color:#fff}
+.goal p{color:#b8c4ee;margin:0}
+
+.skills{display:grid;grid-template-columns:1.2fr 1fr;gap:20px}
+.sk{padding:14px 0;border-bottom:1px solid var(--line)}
+.sk:last-child{border:0}
+.sk .t{display:flex;justify-content:space-between;gap:14px;align-items:baseline;font-weight:500}
+.sk .t b{font:600 13px var(--fb);color:var(--accent);white-space:nowrap}
+.meter{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin-top:9px}
+.meter i{height:8px;border-radius:99px;background:var(--line)}
+.meter i.on{background:var(--accent)}
+.card h3.g{font-size:1.2rem;margin-bottom:6px}
+.hd{margin:22px 0 4px}.hd:first-child{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips span{font:500 14px var(--fm);padding:7px 12px;border-radius:10px;background:var(--soft)}
+.legend{font-size:14px;color:var(--muted);margin-top:14px}
+
+.proj{display:grid;grid-template-columns:320px 1fr;gap:20px;align-items:start}
+.tabs{display:grid;gap:10px}
+.tab{text-align:left;font:inherit;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px 18px;cursor:pointer;color:var(--ink)}
+.tab b{display:block;font:700 1.02rem/1.25 var(--fd)}
+.tab span{font-size:14px;color:var(--muted)}
+.tab:hover{border-color:var(--accent)}
+.tab[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.tab[aria-selected="true"] span{color:inherit;opacity:.85}
+.panel h3{font-size:clamp(1.4rem,2.6vw,1.9rem);margin-bottom:14px;letter-spacing:-.01em}
+.key{display:inline-block;font:500 14px var(--fm);background:var(--night);color:var(--amber);padding:6px 12px;border-radius:10px;margin-bottom:16px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.mini{background:var(--bg);border-radius:16px;padding:16px 18px}
+.mini h4{font:700 1rem var(--fd);margin:0 0 6px;color:var(--accent)}
+.mini p{margin:0;font-size:16px}
+.panel ul{margin:8px 0 14px;padding-left:20px}.panel li{margin-bottom:6px}
+.tools{font-size:15px;color:var(--muted)}
+
+.tl{list-style:none;margin:0;padding:0 0 0 26px;border-left:2px solid var(--line);display:grid;gap:18px}
+.tl li{position:relative}
+.tl li::before{content:"";position:absolute;left:-35px;top:28px;width:14px;height:14px;border-radius:50%;background:var(--accent);border:3px solid var(--bg)}
+.tl time{font-weight:600;font-size:14px;color:var(--accent)}
+.tl h3{font-size:1.25rem;margin:2px 0 4px}.tl p{margin:0;color:var(--muted)}
+.edu{display:grid;grid-template-columns:1fr 1.4fr;gap:20px;margin-top:22px}
+.facts{display:grid;gap:0;margin-top:12px}
+.facts div{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px solid var(--line)}
+.facts div:last-child{border:0}.facts span{color:var(--muted)}.facts b{text-align:right}
+.subj{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.subj .mini h4{color:var(--ink)}
+
+.cta{background:var(--night);color:var(--night-ink);border-radius:32px;padding:clamp(28px,6vw,64px);display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:center}
+.cta h2{color:#fff;font-size:clamp(2rem,5vw,3.4rem)}
+.cta p{color:#b8c4ee}
+.mail{background:#141e47;border:1px solid #2c3a7a;border-radius:20px;padding:22px}
+.mail small{color:#8d9bd0;font-size:14px}
+.mail strong{display:block;font:600 clamp(1rem,2.4vw,1.25rem) var(--fd);color:#fff;overflow-wrap:anywhere;margin:4px 0 16px}
+.mail .btn{border:0;font-family:inherit;font-size:15px;cursor:pointer}
+.mail .btn.ghost{background:transparent;color:var(--night-ink);border:1px solid #3a4a90;margin:8px 0 0 8px}
+footer{padding:26px 0 44px;color:var(--muted);font-size:14px}
+
+@media (max-width:900px){
+  .hero .wrap,.about,.skills,.proj,.edu,.cta{grid-template-columns:1fr}
+  .tabs{grid-template-columns:1fr}
+  .two,.subj{grid-template-columns:1fr}
+  .bar{border-radius:26px;padding-left:16px}
+  nav{order:3;width:100%;margin:0}
+  .hero{padding-top:150px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap"><div class="bar">
+  <a class="logo" href="#home" aria-label="Home">athar<i>.</i>net</a>
+  <nav id="nav" aria-label="Navigasi utama"></nav>
+  <div class="ctrl">
+    <div class="seg" role="group" aria-label="Bahasa / Language">
+      <button type="button" id="b-id" aria-pressed="true">ID</button>
+      <button type="button" id="b-en" aria-pressed="false">EN</button>
+    </div>
+    <button class="pill" id="themeBtn" type="button" aria-label="Ganti tema / Toggle theme">◐</button>
+  </div>
+</div></div></header>
+
+<main>
+<section class="hero" id="home"><div class="wrap">
+  <div>
+    <div class="who">
+      <div class="avatar" id="avatar"></div>
+      <span id="h-who"></span>
+    </div>
+    <h1 id="h-name"></h1>
+    <p class="lead" id="h-lead"></p>
+    <div class="ping" id="h-ping"></div>
+    <div class="actions">
+      <a class="btn primary" href="#projects" id="h-cta1"></a>
+      <a class="btn" href="#contact" id="h-cta2"></a>
+      <a class="btn" id="h-cta3" download></a>
+    </div>
+  </div>
+  <div class="net" aria-hidden="true">
+    <svg viewBox="0 0 480 340">
+      <g class="ln" fill="none"><path d="M60 170H175M175 170H300M300 170L410 80M300 170H410M300 170L410 260"/></g>
+      <g id="nodes"></g>
+      <g id="pk"></g>
+    </svg>
+  </div>
+</div></section>
+
+<section class="block" id="about"><div class="wrap">
+  <h2 id="a-title"></h2><p class="sub" id="a-sub"></p>
+  <div class="about"><div class="card txt" id="a-text"></div><div class="card goal" id="a-goal"></div></div>
+</div></section>
+
+<section class="block" id="skills"><div class="wrap">
+  <h2 id="s-title"></h2><p class="sub" id="s-sub"></p>
+  <div class="skills"><div class="card" id="s-list"></div><div class="card" id="s-tools"></div></div>
+</div></section>
+
+<section class="block" id="projects"><div class="wrap">
+  <h2 id="p-title"></h2><p class="sub" id="p-sub"></p>
+  <div class="proj"><div class="tabs" role="tablist" id="tabs"></div><div class="card panel" id="panel" role="tabpanel"></div></div>
+</div></section>
+
+<section class="block" id="journey"><div class="wrap">
+  <h2 id="j-title"></h2><p class="sub" id="j-sub"></p>
+  <ol class="tl" id="tl"></ol>
+  <div class="edu"><div class="card" id="edu"></div><div class="subj" id="subj"></div></div>
+</div></section>
+
+<section class="block" id="contact"><div class="wrap"><div class="cta">
+  <div><h2 id="c-title"></h2><p id="c-sub"></p></div>
+  <div class="mail" id="mail"></div>
+</div></div></section>
+</main>
+<footer><div class="wrap" id="foot"></div></footer>
+
+<script>
+/* ============ DATA (edit di sini) ============ */
+const D = {
+  name: "Mochammad Athar Al Farizi",
+  email: "tharothar209@gmail.com",
+  cv: "CV_Mochammad_Athar_Al_Farizi.pdf",   // file PDF CV, taruh satu folder dengan file ini
+  photo: "",   // isi nama file foto, mis. "foto.jpg" (taruh satu folder dengan file ini). Kosong = tampil inisial.
+  initials: "AF",
+  id: {
+    ui:{nav:[["about","Tentang"],["skills","Skill"],["projects","Proyek"],["journey","Pengalaman"],["contact","Kontak"]],
+      who:"Teknik Komputer dan Jaringan<br>Kelas XII TKJ 3",
+      lead:"Fokus pada infrastruktur jaringan, administrasi server, dan troubleshooting.",
+      ping:"<b>$</b> ping masa-depan --target karier-jaringan<br><em>balasan: waktu=siap</em>",
+      cta1:"Lihat proyek",cta2:"Hubungi saya",cta3:"Unduh CV (PDF)",
+      about:"Tentang saya",aboutSub:"Membangun jaringan yang stabil dan mudah dikelola.",
+      goalK:"Target karier",goalT:"Junior Network Engineer / IT Support",goalP:"Arah utama: bekerja di bidang infrastruktur jaringan dan dukungan teknis.",
+      skills:"Skill & tools",skillsSub:"Kompetensi teknis dan non-teknis.",hard:"Hard skill",soft:"Soft skill",tools:"Tools yang dikuasai",
+      legend:"Level: 1 segmen = Dasar · 2 = Menengah · 3 = Mahir",
+      projects:"Proyek unggulan",projectsSub:"Pilih proyek untuk melihat masalah, pekerjaan saya, dan hasilnya.",
+      field:"Bidang",problem:"Masalah",did:"Pekerjaan saya",result:"Hasil",tools2:"Tools",
+      journey:"Pengalaman & pendidikan",journeySub:"Dunia kerja, organisasi, dan sekolah.",
+      eduT:"SMKN 2 Kudus",eduRows:[["Jurusan","Teknik Komputer dan Jaringan (TKJ)"],["Kelas","XII TKJ 3"],["Tahun","2024 – 2027"]],
+      subjT:"Mata pelajaran produktif utama",
+      contact:"Mari terhubung dan membangun jaringan bersama.",contactSub:"Saya terbuka untuk kesempatan sebagai Junior Network Engineer atau IT Support. Silakan hubungi saya lewat email.",
+      mailK:"Email profesional",copy:"Salin email",copied:"Tersalin",send:"Kirim email",
+      foot:"Portofolio Digital · XII TKJ · No. Absen 18"},
+    about:["Saya Mochammad Athar Al Farizi, siswa kelas XII Teknik Komputer dan Jaringan (TKJ) yang fokus membangun jaringan lokal dan layanan server yang stabil serta mudah dikelola.","Keahlian utama saya mencakup konfigurasi perangkat jaringan, administrasi server dasar, dan troubleshooting perangkat keras maupun koneksi. Saya telah menjalani PKL di CV. Selaras Abadi Network dan ingin terus berkembang sebagai praktisi infrastruktur jaringan yang rapi, responsif, dan terukur."],
+    traits:["Teliti","Cepat beradaptasi","Tegas saat eksekusi"],
+    hard:[["Konfigurasi router & jaringan lokal (subnetting, VLAN, hotspot)",2,"Menengah"],["Administrasi sistem operasi & server dasar (Linux / Windows Server)",2,"Menengah"],["Troubleshooting jaringan, perangkat keras & cabling",3,"Mahir"]],
+    soft:[["Kerja sama tim & komunikasi teknis",2,"Menengah"],["Manajemen waktu & belajar mandiri",3,"Mahir"]],
+    projects:[
+      {t:"Router mode WISP untuk memperluas sinyal WiFi",f:"Jaringan",k:"WISP · DHCP client · NAT",tools:"Router wireless Tenda, kabel UTP, laptop/HP, web browser / Winbox",
+       c:"Area blank spot (sinyal lemah) di ruangan tertentu perlu terjangkau WiFi tanpa menarik kabel LAN jarak jauh.",
+       w:["Menghubungkan laptop ke router dengan kabel UTP untuk konfigurasi awal.","Mengubah mode router menjadi WISP / Wireless Client dan memilih WiFi utama sebagai sumber sinyal.","Mengatur router memperoleh IP otomatis (DHCP Client) dari router utama.","Mengaktifkan NAT agar perangkat klien dapat mengakses internet.","Membuat SSID baru untuk menyebarkan kembali sinyal ke perangkat klien."],
+       r:"Router terhubung sebagai client ke WiFi utama, mendapat IP otomatis, menjalankan NAT, dan menyebarkan kembali internet lewat SSID baru yang stabil."},
+      {t:"Web server, DNS server, dan firewall di Debian",f:"Server, Sistem & Keamanan",k:"Apache2/Nginx · Bind9 · UFW",tools:"PC Server / Oracle VirtualBox, ISO Debian 11/12, PuTTY, Apache2 / Nginx, Bind9, UFW / iptables",
+       c:"Layanan web lokal perlu diakses lewat nama domain (bukan alamat IP) untuk kebutuhan aplikasi sekolah, sekaligus diamankan dari akses port yang tidak sah.",
+       w:["Menginstal Debian pada PC server atau Oracle VirtualBox.","Mengelola server dari jarak jauh melalui SSH menggunakan PuTTY.","Memasang web server (Apache2 / Nginx) untuk hosting halaman web lokal.","Mengonfigurasi DNS server Bind9 agar domain lokal mengarah ke IP server.","Mengatur firewall (UFW / iptables) agar hanya port HTTP/HTTPS dan SSH yang terbuka."],
+       r:"Halaman web diakses dari komputer klien memakai domain lokal, resolusi IP ke domain berjalan lancar, dan port selain HTTP/HTTPS dan SSH berhasil diblokir firewall."},
+      {t:"Perbaikan konektivitas LAN (kabel UTP & RJ45)",f:"Perakitan, Troubleshooting & Instalasi",k:"ping 192.168.10.1 · 4/4 diterima · 0% loss",tools:"LAN Cable Tester, tang crimping, konektor RJ45 Cat5e/Cat6, kabel UTP, stripper, Command Prompt",
+       c:"Beberapa komputer klien mengalami “Request Timed Out” dan status “Network Cable Unplugged” sehingga akses internet dan berbagi data lokal terhambat.",
+       w:["Menguji koneksi klien dengan ping dan ipconfig di Command Prompt.","Memeriksa kabel dengan LAN Cable Tester dan menemukan kabel putus di bagian dalam.","Mengidentifikasi susunan pin RJ45 straight-through yang tidak standar (pin 3 dan 6 mati).","Memotong dan meng-crimping ulang konektor RJ45 dengan tang crimping.","Menguji ulang dengan LAN Tester dan ping untuk memastikan koneksi pulih."],
+       r:"Setelah re-crimping, seluruh lampu indikator LAN Tester (1–8) menyala berurutan dan koneksi internet klien kembali normal."}
+    ],
+    journey:[{w:"PKL / Magang · 11 Mei – 11 September 2026",t:"CV. Selaras Abadi Network",p:"Praktik kerja lapangan di bidang jaringan."},{w:"Organisasi · 2024 – 2026",t:"Rebana Ar-Roudloh Skada",p:"Anggota kegiatan seni rebana, 2024 – 2026."}],
+    subj:[["Dasar-dasar TJKT","Fondasi jaringan, perangkat keras, dan sistem komputer."],["Teknologi Jaringan Berbasis Luas","Konsep dan konfigurasi jaringan WAN, termasuk wireless."],["Teknologi Layanan Jaringan","Layanan jaringan seperti web server, DNS Bind9, dan keamanan."],["Administrasi Sistem Jaringan","Instalasi dan administrasi server Linux / Windows Server."]]
+  },
+  en: {
+    ui:{nav:[["about","About"],["skills","Skills"],["projects","Projects"],["journey","Experience"],["contact","Contact"]],
+      who:"Computer and Network Engineering<br>Grade 12 TKJ 3",
+      lead:"Focused on network infrastructure, server administration, and troubleshooting.",
+      ping:"<b>$</b> ping future --target network-career<br><em>reply: time=ready</em>",
+      cta1:"View projects",cta2:"Contact me",cta3:"Download CV (PDF)",
+      about:"About me",aboutSub:"Building stable, easy-to-manage networks.",
+      goalK:"Career goal",goalT:"Junior Network Engineer / IT Support",goalP:"Main focus: a role in network infrastructure and technical support.",
+      skills:"Skills & tools",skillsSub:"Technical and soft skills.",hard:"Hard skills",soft:"Soft skills",tools:"Tools & technologies",
+      legend:"Level: 1 segment = Basic · 2 = Intermediate · 3 = Advanced",
+      projects:"Featured projects",projectsSub:"Pick a project to see the challenge, what I did, and the result.",
+      field:"Field",problem:"Challenge",did:"What I did",result:"Result",tools2:"Tools",
+      journey:"Experience & education",journeySub:"Work, organizations, and school.",
+      eduT:"SMKN 2 Kudus",eduRows:[["Major","Computer and Network Engineering (TKJ)"],["Grade","12 TKJ 3"],["Years","2024 – 2027"]],
+      subjT:"Core vocational subjects",
+      contact:"Let’s connect and build networks together.",contactSub:"I am open to opportunities as a Junior Network Engineer or IT Support. Please reach me at the email below.",
+      mailK:"Professional email",copy:"Copy email",copied:"Copied",send:"Send email",
+      foot:"Digital Portfolio · Grade 12 TKJ · Roll No. 18"},
+    about:["I am Mochammad Athar Al Farizi, a Grade 12 student majoring in Computer and Network Engineering (TKJ). I focus on building stable, easy-to-manage local networks and server services.","My core strengths include network device configuration, basic server administration, and troubleshooting hardware and connectivity issues. I completed an internship at CV. Selaras Abadi Network, and I want to keep growing as a network infrastructure professional who works neatly, responds quickly, and delivers measurable results."],
+    traits:["Meticulous","Quick to adapt","Decisive in execution"],
+    hard:[["Router and local network configuration (subnetting, VLAN, hotspot)",2,"Intermediate"],["Operating system and basic server administration (Linux / Windows Server)",2,"Intermediate"],["Network, hardware, and cabling troubleshooting",3,"Advanced"]],
+    soft:[["Teamwork and technical communication",2,"Intermediate"],["Time management and self-directed learning",3,"Advanced"]],
+    projects:[
+      {t:"WISP-mode router to extend WiFi coverage",f:"Networking",k:"WISP · DHCP client · NAT",tools:"Tenda wireless router, UTP cable, laptop/phone, web browser / Winbox",
+       c:"A weak-signal (dead zone) area in one room needed WiFi coverage without running a long LAN cable.",
+       w:["Connected a laptop to the router with a UTP cable for initial setup.","Switched the router to WISP / Wireless Client mode and selected the main WiFi as the signal source.","Configured the router to obtain an IP address automatically (DHCP client) from the main router.","Enabled NAT so client devices could access the internet.","Created a new SSID to rebroadcast the signal to client devices."],
+       r:"The router connected as a client to the main WiFi, obtained an IP address automatically, ran NAT, and rebroadcast the internet through a new, stable SSID."},
+      {t:"Web server, DNS server, and firewall on Debian",f:"Server, Systems & Security",k:"Apache2/Nginx · Bind9 · UFW",tools:"Server PC / Oracle VirtualBox, Debian 11/12 ISO, PuTTY, Apache2 / Nginx, Bind9, UFW / iptables",
+       c:"A local web service needed to be reachable by domain name (instead of IP address) for school applications, and protected from unauthorized port access.",
+       w:["Installed Debian on a server PC and in Oracle VirtualBox.","Managed the server remotely over SSH using PuTTY.","Deployed a web server (Apache2 / Nginx) to host a local web page.","Configured a Bind9 DNS server to point the local domain to the server’s IP address.","Secured the server with a UFW / iptables firewall that left only HTTP/HTTPS and SSH ports open."],
+       r:"The web page loaded from client computers using the local domain, IP-to-domain resolution worked smoothly, and the firewall blocked every port except HTTP/HTTPS and SSH."},
+      {t:"Repairing LAN connectivity (UTP cable & RJ45)",f:"Assembly, Troubleshooting & Installation",k:"ping 192.168.10.1 · 4/4 received · 0% loss",tools:"LAN cable tester, crimping tool, RJ45 Cat5e/Cat6 connectors, UTP cable, stripper, Command Prompt",
+       c:"Several client computers showed “Request Timed Out” and “Network Cable Unplugged” errors, which disrupted internet access and local file sharing.",
+       w:["Tested client connectivity with ping and ipconfig in Command Prompt.","Inspected the cable with a LAN cable tester and found an internal break.","Identified a non-standard RJ45 straight-through pin order (pins 3 and 6 dead).","Cut and re-crimped the RJ45 connector with a crimping tool.","Retested with the LAN tester and ping to confirm the connection was restored."],
+       r:"After re-crimping, all eight LAN tester indicator lights lit up in sequence and client internet connectivity returned to normal."}
+    ],
+    journey:[{w:"Internship · May 11 – September 11, 2026",t:"CV. Selaras Abadi Network",p:"Work-based internship in networking."},{w:"Organization · 2024 – 2026",t:"Rebana Ar-Roudloh Skada",p:"Member of a rebana (frame drum) arts group, 2024 – 2026."}],
+    subj:[["TJKT Fundamentals","Foundations of networking, hardware, and computer systems."],["Wide Area Network Technology","WAN concepts and configuration, including wireless."],["Network Service Technology","Network services such as web servers, Bind9 DNS, and security."],["Network Systems Administration","Installation and administration of Linux / Windows Server."]]
+  },
+  tools:["Winbox","Router Web Admin","Debian Linux","Oracle VirtualBox","PuTTY (SSH)","Apache2 / Nginx","Bind9 (DNS)","UFW / iptables","LAN Cable Tester","Crimping Tool","CMD: ping, ipconfig"]
+};
+
+/* ============ TAMPILAN ============ */
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let lang="id",tab=0;
+try{const s=localStorage.getItem("pf-lang");if(s==="en"||s==="id")lang=s}catch(e){}
+try{const t=localStorage.getItem("pf-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}
+const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+function drawNet(){
+  const N=[[60,170,"Internet",0,"ISP"],[175,170,"Router",1,"WISP · NAT"],[300,170,"Switch",0,"VLAN"],[410,80,"Server",1,"Debian"],[410,170,"Client",0,"LAN"],[410,260,"WiFi",0,"SSID"]];
+  $("nodes").innerHTML=N.map(([x,y,l,h,c])=>`<rect class="nd${h?" hot":""}" x="${x-34}" y="${y-22}" width="68" height="44" rx="12"/><text x="${x}" y="${y+4}">${l}</text><text class="cap" x="${x}" y="${y+40}">${c}</text>`).join("");
+  if(still){$("pk").innerHTML="";return}
+  const P=["M60 170H175H300L410 80","M60 170H175H300H410","M60 170H175H300L410 260"];
+  $("pk").innerHTML=P.map((d,i)=>`<circle class="pk" r="5"><animateMotion dur="3.6s" begin="${i*1.2}s" repeatCount="indefinite" path="${d}"/></circle>`).join("");
+}
+
+function render(){
+  const L=D[lang],U=L.ui;
+  document.documentElement.lang=lang;
+  $("b-id").setAttribute("aria-pressed",lang==="id");$("b-en").setAttribute("aria-pressed",lang==="en");
+  $("nav").innerHTML=U.nav.map(([h,t])=>`<a href="#${h}">${esc(t)}</a>`).join("");
+  $("avatar").innerHTML=D.photo?`<img src="${esc(D.photo)}" alt="${esc(D.name)}">`:D.initials;
+  $("h-who").innerHTML=U.who;$("h-lead").textContent=U.lead;$("h-ping").innerHTML=U.ping;
+  $("h-name").textContent=D.name;
+  $("h-cta1").textContent=U.cta1;$("h-cta2").textContent=U.cta2;$("h-cta3").textContent=U.cta3;$("h-cta3").href=D.cv;
+  $("a-title").textContent=U.about;$("a-sub").textContent=U.aboutSub;
+  $("a-text").innerHTML=L.about.map(p=>`<p>${esc(p)}</p>`).join("")+`<div class="traits">${L.traits.map(t=>`<span>${esc(t)}</span>`).join("")}</div>`;
+  $("a-goal").innerHTML=`<small>${esc(U.goalK)}</small><h3>${esc(U.goalT)}</h3><p>${esc(U.goalP)}</p>`;
+  $("s-title").textContent=U.skills;$("s-sub").textContent=U.skillsSub;
+  const rows=a=>a.map(([n,lv,t])=>`<div class="sk"><div class="t"><span>${esc(n)}</span><b>${esc(t)}</b></div><div class="meter" role="img" aria-label="${lv}/3">${[1,2,3].map(i=>`<i${i<=lv?' class="on"':""}></i>`).join("")}</div></div>`).join("");
+  $("s-list").innerHTML=`<h3 class="g hd">${esc(U.hard)}</h3>${rows(L.hard)}<h3 class="g hd">${esc(U.soft)}</h3>${rows(L.soft)}<div class="legend">${esc(U.legend)}</div>`;
+  $("s-tools").innerHTML=`<h3 class="g">${esc(U.tools)}</h3><div class="chips">${D.tools.map(t=>`<span>${esc(t)}</span>`).join("")}</div>`;
+  $("p-title").textContent=U.projects;$("p-sub").textContent=U.projectsSub;
+  $("tabs").innerHTML=L.projects.map((p,i)=>`<button class="tab" role="tab" id="t${i}" aria-selected="${i===tab}" aria-controls="panel" data-i="${i}"><b>${esc(p.t)}</b><span>${esc(p.f)}</span></button>`).join("");
+  const p=L.projects[tab];
+  $("panel").setAttribute("aria-labelledby","t"+tab);
+  $("panel").innerHTML=`<h3>${esc(p.t)}</h3><div class="key">${esc(p.k)}</div>
+    <div class="two"><div class="mini"><h4>${esc(U.problem)}</h4><p>${esc(p.c)}</p></div><div class="mini"><h4>${esc(U.result)}</h4><p>${esc(p.r)}</p></div></div>
+    <h4 style="font:700 1.05rem var(--fd);margin:18px 0 0">${esc(U.did)}</h4><ul>${p.w.map(w=>`<li>${esc(w)}</li>`).join("")}</ul>
+    <p class="tools"><strong>${esc(U.tools2)}:</strong> ${esc(p.tools)}</p>`;
+  $("j-title").textContent=U.journey;$("j-sub").textContent=U.journeySub;
+  $("tl").innerHTML=L.journey.map(j=>`<li class="card"><time>${esc(j.w)}</time><h3>${esc(j.t)}</h3><p>${esc(j.p)}</p></li>`).join("");
+  $("edu").innerHTML=`<h3 class="g">${esc(U.eduT)}</h3><div class="facts">${U.eduRows.map(([a,b])=>`<div><span>${esc(a)}</span><b>${esc(b)}</b></div>`).join("")}</div>`;
+  $("subj").innerHTML=`<h3 class="g" style="grid-column:1/-1;margin:0">${esc(U.subjT)}</h3>`+L.subj.map(([t,d])=>`<div class="card mini" style="padding:18px"><h4>${esc(t)}</h4><p>${esc(d)}</p></div>`).join("");
+  $("c-title").textContent=U.contact;$("c-sub").textContent=U.contactSub;
+  $("mail").innerHTML=`<small>${esc(U.mailK)}</small><strong>${esc(D.email)}</strong><a class="btn primary" href="mailto:${esc(D.email)}">${esc(U.send)}</a><a class="btn ghost" href="${esc(D.cv)}" download>${esc(U.cta3)}</a><button class="btn ghost" id="copyBtn" type="button">${esc(U.copy)}</button>`;
+  $("foot").textContent=`© 2026 ${D.name} · ${U.foot}`;
+  $("copyBtn").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(D.email);$("copyBtn").textContent=U.copied}catch(e){$("copyBtn").textContent=D.email}});
+}
+function setLang(l){lang=l;try{localStorage.setItem("pf-lang",l)}catch(e){}render()}
+$("b-id").onclick=()=>setLang("id");$("b-en").onclick=()=>setLang("en");
+$("tabs").addEventListener("click",e=>{const b=e.target.closest(".tab");if(b){tab=+b.dataset.i;render();$("t"+tab).focus()}});
+$("themeBtn").onclick=()=>{
+  const cur=document.documentElement.getAttribute("data-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");
+  const n=cur==="dark"?"light":"dark";document.documentElement.setAttribute("data-theme",n);
+  try{localStorage.setItem("pf-theme",n)}catch(e){}
+};
+drawNet();render();
+</script>
+</body>
+</html>
